@@ -40,8 +40,16 @@
 
 ### Activity
 
-<p>
-  <img src="https://streak-stats.demolab.com?user=AAyoub-0&hide_border=true&theme=transparent&ring=2a9d8f&fire=2a9d8f&currStreakLabel=2a9d8f" alt="GitHub streak">
+<p align="left">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats">
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Commits per hour">
+</p>
+<p align="left">
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Top languages by repo">
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Top languages by commit">
+</p>
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=AAyoub-0&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </p>
 
 ### Contact
