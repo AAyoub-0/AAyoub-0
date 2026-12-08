@@ -5,12 +5,13 @@
 
 ### Stack
 
-
-| **Languages** | C, C++, C#, JavaScript, Python |
-| **Front-end** | HTML, CSS, Vue.js, React, Blazor, Tailwind CSS, Bootstrap |
-| **Back-end** | .NET 8, REST APIs, SQL Server |
-| **DevOps** | Docker, Docker Compose, Linux, Git |
-| **AI** | AI coding agents, prompting, rapid prototyping |
+<table>
+  <tr><td><b>Languages</b></td><td>C, C++, C#, JavaScript, Python</td></tr>
+  <tr><td><b>Front-end</b></td><td>HTML, CSS, Vue.js, React, Blazor, Tailwind CSS, Bootstrap</td></tr>
+  <tr><td><b>Back-end</b></td><td>.NET 8, REST APIs, SQL Server</td></tr>
+  <tr><td><b>DevOps</b></td><td>Docker, Docker Compose, Linux, Git</td></tr>
+  <tr><td><b>AI</b></td><td>AI coding agents, prompting, rapid prototyping</td></tr>
+</table>
 
 <p>
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,js,py,html,css&perline=7" alt="Languages">
