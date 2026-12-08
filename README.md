@@ -17,7 +17,7 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,js,py,html,css&perline=7" alt="Languages">
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=vue,react,tailwind,bootstrap,dotnet,docker,linux,git&perline=8" alt="Frameworks and tools">
+  <img src="https://skillicons.dev/icons?i=vue,react,tailwind,dotnet,docker,linux,git&perline=7" alt="Frameworks and tools">
 </p>
 
 ### Activity
