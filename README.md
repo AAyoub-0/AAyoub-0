@@ -1,5 +1,5 @@
-<h1 align="center">Ayoub Boumallassa</h1>
-<p align="center"><b>Full-Stack Developer</b> · Student at 42 Lyon · AI &amp; DevOps track</p>
+<h1 align="left">Ayoub Boumallassa</h1>
+<p align="left"><b>Full-Stack Developer</b> · Student at 42 Lyon · AI &amp; DevOps track</p>
 
 ---
 
