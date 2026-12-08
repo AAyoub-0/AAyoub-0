@@ -5,6 +5,7 @@
 
 ### Stack
 
+| | |
 |---|---|
 | **Languages** | C, C++, C#, JavaScript, Python |
 | **Front-end** | HTML, CSS, Vue.js, React, Blazor, Tailwind CSS, Bootstrap |
