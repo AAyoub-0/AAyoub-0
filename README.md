@@ -5,7 +5,7 @@
 
 ### Stack
 
-| | |
+|---|---|
 | **Languages** | C, C++, C#, JavaScript, Python |
 | **Front-end** | HTML, CSS, Vue.js, React, Blazor, Tailwind CSS, Bootstrap |
 | **Back-end** | .NET 8, REST APIs, SQL Server |
@@ -16,7 +16,7 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,js,py,html,css&perline=7" alt="Languages">
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=vue,react,bootstrap,dotnet,docker,linux,git&perline=7" alt="Frameworks and tools">
+  <img src="https://skillicons.dev/icons?i=vue,react,tailwind,bootstrap,dotnet,docker,linux,git&perline=8" alt="Frameworks and tools">
 </p>
 
 ### Activity
